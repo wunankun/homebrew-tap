@@ -1,6 +1,6 @@
 cask "hipposhelf" do
-  version "1.8"
-  sha256 "c57d7e33a85549dfb8db84c7c229794f05065035f831b8f729db29411406afbb"
+  version "1.9"
+  sha256 "4dfd387ea9dcd9e2f4e5e328194d87a50e609e05840bc418d15970536441f6fb"
 
   url "https://github.com/wunankun/HippoShelf/releases/download/v#{version}/HippoShelf-#{version}-universal.zip"
   name "HippoShelf"
