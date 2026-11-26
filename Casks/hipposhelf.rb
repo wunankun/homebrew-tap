@@ -7,7 +7,7 @@ cask "hipposhelf" do
   desc "Hippo-shaped temporary shelf for dragging files"
   homepage "https://github.com/wunankun/HippoShelf"
 
-  app "HippoShelf.app"
+  app "HippoShelf-#{version}/HippoShelf.app"
 
   caveats <<~EOS
     HippoShelf is a locally signed app and has not been notarized by Apple.
